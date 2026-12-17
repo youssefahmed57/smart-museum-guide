@@ -1,0 +1,221 @@
+﻿Analyzing mobile_app...                                         
+
+warning - Unused import: 'screens/auth/login_screen.dart' - lib\main.dart:11:8 - unused_import
+warning - Unused import: 'screens/home/home_screen.dart' - lib\main.dart:12:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\main.dart:17:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:20:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:26:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:27:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:32:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:34:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:35:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:36:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:40:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:47:3 - avoid_print
+warning - Unused import: 'package:flutter/material.dart' - lib\models.dart:2:8 - unused_import
+warning - The value of the local variable 'exhibitsCount' isn't used - lib\models.dart:91:11 - unused_local_variable
+warning - The declaration '_parseMuseumType' isn't referenced - lib\models.dart:175:21 - unused_element
+warning - The value of the local variable 'audioUrl' isn't used - lib\models.dart:320:11 - unused_local_variable
+warning - The declaration '_parseCategory' isn't referenced - lib\models.dart:368:27 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\artifacts\artifact_details_screen.dart:237:124 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\screens\artifacts\artifact_details_screen.dart:319:36 - unnecessary_to_list_in_spreads
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\login_screen.dart:85:34 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\login_screen.dart:89:42 - use_build_context_synchronously
+warning - Unused import: 'login_screen.dart' - lib\screens\auth\register_screen.dart:5:8 - unused_import
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\register_screen.dart:110:36 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\register_screen.dart:111:36 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\register_screen.dart:114:42 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:56:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:57:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:61:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:65:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:68:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:69:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:70:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:92:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:116:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:117:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:118:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:119:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:120:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:124:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:149:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:150:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:151:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:152:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:153:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:154:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:155:5 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:261:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:263:29 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\booking_screen.dart:291:15 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:317:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:318:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:334:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:370:48 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\booking_screen.dart:394:15 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\booking\booking_screen.dart:540:51 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\booking\booking_screen.dart:540:55 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:635:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:699:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:700:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:704:69 - deprecated_member_use
+   info - Unnecessary braces in a string interpolation - lib\screens\booking\booking_screen.dart:742:35 - unnecessary_brace_in_string_interps
+warning - Dead code - lib\screens\chatbot\chatbot_screen.dart:70:52 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\screens\chatbot\chatbot_screen.dart:70:55 - dead_null_aware_expression
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chatbot\chatbot_screen.dart:105:92 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:140:75 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:191:91 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:241:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:243:87 - deprecated_member_use
+warning - Unused import: '../../models.dart' - lib\screens\home\home_search_delegate.dart:2:8 - unused_import
+warning - The value of the field '_hasBooking' isn't used - lib\screens\museums\museum_details_screen.dart:21:8 - unused_field
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:31:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:47:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:62:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:141:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:141:92 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:230:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:232:71 - deprecated_member_use
+warning - Unused import: '../../models.dart' - lib\screens\museums\museums_list_screen.dart:4:8 - unused_import
+   info - The type of the right operand ('String') isn't a subtype or a supertype of the left operand ('Governorate') - lib\screens\museums\museums_list_screen.dart:26:53 - unrelated_type_equality_checks
+   info - Unnecessary use of multiple underscores - lib\screens\museums\museums_list_screen.dart:50:46 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding\onboarding_screen.dart:63:50 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\screens\planner\planner_screen.dart:113:42 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\planner\planner_screen.dart:114:38 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\planner\planner_screen.dart:116:75 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\planner\planner_screen.dart:146:90 - deprecated_member_use
+warning - Unused import: '../../widgets/custom_button.dart' - lib\screens\profile\profile_screen.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile\profile_screen.dart:53:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile\profile_screen.dart:58:86 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:148:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:162:52 - deprecated_member_use
+warning - The '!' will have no effect because the receiver can't be null - lib\screens\scanner\scanner_screen.dart:200:61 - unnecessary_non_null_assertion
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:228:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:243:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:275:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:368:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:383:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:429:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:446:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:480:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:484:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:491:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:531:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:543:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:545:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:572:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:596:23 - deprecated_member_use
+warning - Unused import: 'auth/login_screen.dart' - lib\screens\splash_screen.dart:5:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:57:39 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:50:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:66:7 - avoid_print
+warning - The declaration '_put' isn't referenced - lib\services\api_service.dart:72:26 - unused_element
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:82:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:94:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:136:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:137:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:138:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:141:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:148:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:151:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:157:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:158:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:163:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:167:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:168:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:172:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:179:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:180:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:188:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:191:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:237:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:245:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:249:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:255:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:265:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:269:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:275:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:289:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:293:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:323:9 - avoid_print
+warning - The value of the local variable 'langStr' isn't used - lib\services\api_service.dart:361:11 - unused_local_variable
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:362:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:370:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:374:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:377:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:382:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:383:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:384:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:388:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:390:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:391:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:396:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:404:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:408:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:412:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:416:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:417:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:418:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:419:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:422:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:423:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:424:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:430:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:457:5 - avoid_print
+warning - Unnecessary cast - lib\services\api_service.dart:513:17 - unnecessary_cast
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:680:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:687:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:688:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:700:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:710:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:711:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:729:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:730:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:731:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:732:5 - avoid_print
+warning - The value of the local variable 'exhibitsCount' isn't used - lib\services\api_service.dart:741:11 - unused_local_variable
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:744:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:747:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:759:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:767:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:789:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:790:5 - avoid_print
+warning - The declaration '_normalizePricing' isn't referenced - lib\services\api_service.dart:796:24 - unused_element
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\services\nfc_service.dart:1:8 - unnecessary_import
+   info - Don't invoke 'print' in production code - lib\services\nfc_service.dart:44:9 - avoid_print
+   info - Use of 'return' in a 'finally' clause - lib\services\nfc_service.dart:137:23 - control_flow_in_finally
+warning - Unused import: '../models.dart' - lib\widgets\floating_ai_agent.dart:6:8 - unused_import
+   info - The private field _offset could be 'final' - lib\widgets\floating_ai_agent.dart:23:10 - prefer_final_fields
+warning - The value of the field '_offset' isn't used - lib\widgets\floating_ai_agent.dart:23:10 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_ai_agent.dart:86:83 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_ai_agent.dart:129:101 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:45:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:96:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:124:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:165:91 - deprecated_member_use
+
+C:\Users\MH\flutter\bin
+\flutter.bat : 195 
+issues found. (ran in 
+8.7s)
+At line:1 char:1
++ C:\Users\MH\flutter\b
+in\flutter.bat analyze 
+--no-pub > 
+final_clean_ch ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (195 issues fo   
+ und. (ran in 8.7s)    
+:String) [], Remot    
+eException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 

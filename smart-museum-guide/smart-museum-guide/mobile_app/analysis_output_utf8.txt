@@ -1,0 +1,269 @@
+﻿Analyzing mobile_app...                                         
+
+warning - Unused import: 'screens/auth/login_screen.dart' - lib\main.dart:11:8 - unused_import
+warning - Unused import: 'screens/home/home_screen.dart' - lib\main.dart:12:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\main.dart:17:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:20:3 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:26:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:27:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:32:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:34:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:35:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:36:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:40:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:47:3 - avoid_print
+warning - Unused import: 'package:flutter/material.dart' - lib\models.dart:2:8 - unused_import
+warning - The value of the local variable 'exhibitsCount' isn't used - lib\models.dart:88:11 - unused_local_variable
+warning - The declaration '_parseMuseumType' isn't referenced - lib\models.dart:172:21 - unused_element
+warning - The value of the local variable 'audioUrl' isn't used - lib\models.dart:317:11 - unused_local_variable
+warning - The declaration '_parseCategory' isn't referenced - lib\models.dart:365:27 - unused_element
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\artifacts\artifact_details_screen.dart:73:50 - argument_type_not_assignable
+  error - The method 'addPoints' isn't defined for the type 'AppProvider' - lib\screens\artifacts\artifact_details_screen.dart:82:59 - undefined_method
+  error - The method 'isFavorite' isn't defined for the type 'AppProvider' - lib\screens\artifacts\artifact_details_screen.dart:167:36 - undefined_method
+  error - The method 'toggleFavorite' isn't defined for the type 'AppProvider' - lib\screens\artifacts\artifact_details_screen.dart:182:58 - undefined_method
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\artifacts\artifact_details_screen.dart:196:75 - argument_type_not_assignable
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\artifacts\artifact_details_screen.dart:223:94 - argument_type_not_assignable
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\artifacts\artifact_details_screen.dart:231:70 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\artifacts\artifact_details_screen.dart:237:124 - deprecated_member_use
+   info - Unnecessary use of 'toList' in a spread - lib\screens\artifacts\artifact_details_screen.dart:319:36 - unnecessary_to_list_in_spreads
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\login_screen.dart:85:34 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\login_screen.dart:89:42 - use_build_context_synchronously
+warning - Unused import: 'login_screen.dart' - lib\screens\auth\register_screen.dart:5:8 - unused_import
+  error - The named parameter 'name' is required, but there's no corresponding argument - lib\screens\auth\register_screen.dart:98:53 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 4 found - lib\screens\auth\register_screen.dart:99:21 - extra_positional_arguments_could_be_named
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\register_screen.dart:110:36 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\register_screen.dart:111:36 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\auth\register_screen.dart:114:42 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:56:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:57:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:61:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:65:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:68:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:69:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:70:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:92:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:116:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:117:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:118:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:119:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:120:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:124:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:149:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:150:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:151:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:152:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:153:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:154:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\booking\booking_screen.dart:155:5 - avoid_print
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\booking\booking_screen.dart:172:57 - argument_type_not_assignable
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\booking\booking_screen.dart:212:60 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:261:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:263:29 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\booking_screen.dart:291:15 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:317:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:318:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:334:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:370:48 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\booking_screen.dart:394:15 - deprecated_member_use
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\booking\booking_screen.dart:501:55 - argument_type_not_assignable
+   info - Unnecessary use of multiple underscores - lib\screens\booking\booking_screen.dart:540:51 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\booking\booking_screen.dart:540:55 - unnecessary_underscores
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\booking\booking_screen.dart:555:52 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:635:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:699:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:700:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_screen.dart:704:69 - deprecated_member_use
+   info - Unnecessary braces in a string interpolation - lib\screens\booking\booking_screen.dart:742:35 - unnecessary_brace_in_string_interps
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\chatbot\chatbot_screen.dart:65:71 - argument_type_not_assignable
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\chatbot\chatbot_screen.dart:65:142 - argument_type_not_assignable
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\chatbot\chatbot_screen.dart:67:81 - argument_type_not_assignable
+warning - Dead code - lib\screens\chatbot\chatbot_screen.dart:70:52 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\screens\chatbot\chatbot_screen.dart:70:55 - dead_null_aware_expression
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\chatbot\chatbot_screen.dart:87:50 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\chatbot\chatbot_screen.dart:105:92 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:140:75 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:191:91 - deprecated_member_use
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\home\home_screen.dart:206:78 - argument_type_not_assignable
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\home\home_screen.dart:207:90 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:241:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home\home_screen.dart:243:87 - deprecated_member_use
+warning - Unused import: '../../models.dart' - lib\screens\home\home_search_delegate.dart:2:8 - unused_import
+  error - The getter 'artifacts' isn't defined for the type 'AppProvider' - lib\screens\home\home_search_delegate.dart:71:35 - undefined_getter
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\home\home_search_delegate.dart:105:38 - argument_type_not_assignable
+warning - The value of the field '_hasBooking' isn't used - lib\screens\museums\museum_details_screen.dart:21:8 - unused_field
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:31:5 - avoid_print
+  error - The getter 'apiService' isn't defined for the type 'AppProvider' - lib\screens\museums\museum_details_screen.dart:37:44 - undefined_getter
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:47:9 - avoid_print
+  error - The method 'hasBookingForMuseum' isn't defined for the type 'AppProvider' - lib\screens\museums\museum_details_screen.dart:51:44 - undefined_method
+   info - Don't invoke 'print' in production code - lib\screens\museums\museum_details_screen.dart:62:7 - avoid_print
+  error - The getter 'artifacts' isn't defined for the type 'AppProvider' - lib\screens\museums\museum_details_screen.dart:89:36 - undefined_getter
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\museums\museum_details_screen.dart:98:43 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:141:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:141:92 - deprecated_member_use
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\museums\museum_details_screen.dart:212:84 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:230:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\museums\museum_details_screen.dart:232:71 - deprecated_member_use
+   info - The type of the right operand ('String') isn't a subtype or a supertype of the left operand ('Language') - lib\screens\museums\museum_details_screen.dart:240:58 - unrelated_type_equality_checks
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\museums\museum_details_screen.dart:259:50 - argument_type_not_assignable
+warning - Unused import: '../../models.dart' - lib\screens\museums\museums_list_screen.dart:4:8 - unused_import
+   info - The type of the right operand ('String') isn't a subtype or a supertype of the left operand ('Governorate') - lib\screens\museums\museums_list_screen.dart:26:53 - unrelated_type_equality_checks
+   info - Unnecessary use of multiple underscores - lib\screens\museums\museums_list_screen.dart:50:46 - unnecessary_underscores
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\museums\museums_list_screen.dart:114:78 - argument_type_not_assignable
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\museums\museums_list_screen.dart:116:90 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding\onboarding_screen.dart:63:50 - deprecated_member_use
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\planner\planner_screen.dart:54:75 - argument_type_not_assignable
+   info - Statements in an if should be enclosed in a block - lib\screens\planner\planner_screen.dart:113:42 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\planner\planner_screen.dart:114:38 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\planner\planner_screen.dart:116:75 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\planner\planner_screen.dart:146:90 - deprecated_member_use
+warning - Unused import: '../../widgets/custom_button.dart' - lib\screens\profile\profile_screen.dart:4:8 - unused_import
+  error - The getter 'currentUser' isn't defined for the type 'AppProvider' - lib\screens\profile\profile_screen.dart:13:30 - undefined_getter
+  error - The getter 'artifacts' isn't defined for the type 'AppProvider' - lib\screens\profile\profile_screen.dart:17:43 - undefined_getter
+  error - The getter 'artifacts' isn't defined for the type 'AppProvider' - lib\screens\profile\profile_screen.dart:18:42 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile\profile_screen.dart:53:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\profile\profile_screen.dart:58:86 - deprecated_member_use
+  error - The getter 'activeMuseumId' isn't defined for the type 'AppProvider' - lib\screens\scanner\scanner_screen.dart:76:35 - undefined_getter
+  error - The getter 'apiService' isn't defined for the type 'AppProvider' - lib\screens\scanner\scanner_screen.dart:128:36 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:148:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:162:52 - deprecated_member_use
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\screens\scanner\scanner_screen.dart:182:31 - argument_type_not_assignable
+warning - The '!' will have no effect because the receiver can't be null - lib\screens\scanner\scanner_screen.dart:200:61 - unnecessary_non_null_assertion
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:228:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:243:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:275:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:368:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:383:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:429:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:446:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:480:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:484:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:491:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:531:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:543:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:545:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:572:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\scanner\scanner_screen.dart:596:23 - deprecated_member_use
+  error - The getter 'currentUser' isn't defined for the type 'AppProvider' - lib\screens\settings\settings_screen.dart:26:53 - undefined_getter
+  error - The getter 'currentUser' isn't defined for the type 'AppProvider' - lib\screens\settings\settings_screen.dart:27:44 - undefined_getter
+  error - The getter 'currentUser' isn't defined for the type 'AppProvider' - lib\screens\settings\settings_screen.dart:28:45 - undefined_getter
+  error - The getter 'themeMode' isn't defined for the type 'AppProvider' - lib\screens\settings\settings_screen.dart:52:45 - undefined_getter
+  error - The getter 'themeMode' isn't defined for the type 'AppProvider' - lib\screens\settings\settings_screen.dart:53:40 - undefined_getter
+  error - The method 'toggleTheme' isn't defined for the type 'AppProvider' - lib\screens\settings\settings_screen.dart:54:53 - undefined_method
+  error - The getter 'themeMode' isn't defined for the type 'AppProvider' - lib\screens\settings\settings_screen.dart:55:49 - undefined_getter
+warning - Unused import: 'auth/login_screen.dart' - lib\screens\splash_screen.dart:5:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:57:39 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:50:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:66:7 - avoid_print
+warning - The declaration '_put' isn't referenced - lib\services\api_service.dart:72:26 - unused_element
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:82:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:94:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:136:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:137:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:138:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:141:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:148:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:151:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:157:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:158:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:163:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:167:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:168:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:172:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:179:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:180:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:188:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:191:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:237:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:245:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:249:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:255:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:265:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:269:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:275:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:289:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:293:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:323:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:361:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:369:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:373:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:376:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:381:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:382:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:383:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:387:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:389:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:390:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:395:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:402:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:406:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:410:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:414:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:415:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:416:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:417:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:420:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:421:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:422:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:428:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:455:5 - avoid_print
+warning - Unnecessary cast - lib\services\api_service.dart:511:17 - unnecessary_cast
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:678:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:685:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:686:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:698:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:708:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:709:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:727:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:728:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:729:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:730:5 - avoid_print
+warning - The value of the local variable 'exhibitsCount' isn't used - lib\services\api_service.dart:739:11 - unused_local_variable
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:742:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:745:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:757:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:765:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:787:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:788:5 - avoid_print
+warning - The declaration '_normalizePricing' isn't referenced - lib\services\api_service.dart:794:24 - unused_element
+  error - The name 'visitorId' is already defined - lib\services\api_service.dart:851:15 - duplicate_definition
+warning - Unused import: '../models.dart' - lib\services\gemini_service.dart:3:8 - unused_import
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\services\nfc_service.dart:1:8 - unnecessary_import
+   info - Don't invoke 'print' in production code - lib\services\nfc_service.dart:44:9 - avoid_print
+   info - Use of 'return' in a 'finally' clause - lib\services\nfc_service.dart:137:23 - control_flow_in_finally
+warning - Unused import: '../models.dart' - lib\widgets\floating_ai_agent.dart:6:8 - unused_import
+   info - The private field _offset could be 'final' - lib\widgets\floating_ai_agent.dart:23:10 - prefer_final_fields
+warning - The value of the field '_offset' isn't used - lib\widgets\floating_ai_agent.dart:23:10 - unused_field
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\widgets\floating_ai_agent.dart:43:72 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_ai_agent.dart:86:83 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_ai_agent.dart:129:101 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:45:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:96:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:124:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\floating_chatbot.dart:165:91 - deprecated_member_use
+  error - The argument type 'Language' can't be assigned to the parameter type 'String'.  - lib\widgets\floating_chatbot.dart:240:70 - argument_type_not_assignable
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+C:\Users\MH\flutter\bin
+\flutter.bat : 243 
+issues found. (ran in 
+6.8s)
+At line:1 char:1
++ C:\Users\MH\flutter\b
+in\flutter.bat analyze 
+--no-pub > 
+analysis_outpu ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (243 issues fo   
+ und. (ran in 6.8s)    
+:String) [], Remot    
+eException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
